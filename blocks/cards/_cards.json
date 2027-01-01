@@ -43,12 +43,15 @@
           "multi": false
         },
         {
+<<<<<<< HEAD
           "component": "hidden",
           "valueType": "string",
           "name": "imageMimeType",
           "value": ""
         },
         {
+=======
+>>>>>>> 7e7f572 (Initial commit)
           "component": "richtext",
           "name": "text",
           "value": "",
